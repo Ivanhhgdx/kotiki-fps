@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Котики FPS</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene" aria-label="Котики FPS"></canvas>
+
+    <div id="hud" aria-live="polite">
+      <div class="hud-item" id="fps">FPS: —</div>
+      <div class="hud-item" id="count">Котиков: 0</div>
+      <div class="hud-item" id="status">Готово</div>
+    </div>
+
+    <aside id="sidePanel" aria-live="polite">
+      <h1>Котики FPS</h1>
+      <p class="muted">Стресс‑тест: сколько котиков выдержит устройство.</p>
+      <div class="buttons">
+        <button id="startBtn" class="primary">Начать</button>
+        <button id="restartBtn" class="ghost">Повторить</button>
+      </div>
+      <div id="sideResult" class="result">Результат появится после теста.</div>
+    </aside>
+
+    <div id="resultModal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <div class="confetti" id="confetti"></div>
+        <h2>Готово!</h2>
+        <p id="resultText">—</p>
+        <button id="closeResult" class="primary">Ок</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
